@@ -1,0 +1,47 @@
+{
+  "name": "@tsagent/1password",
+  "version": "1.0.0",
+  "description": "1Password client library with CLI demo - unified interface for Connect and Cloud SDK",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "bin": {
+    "1password": "./dist/cli/main.js"
+  },
+  "scripts": {
+    "build": "rm -rf dist && tsc -p tsconfig.json",
+    "dev": "tsx src/cli/main.ts",
+    "start": "tsx src/cli/main.ts"
+  },
+  "dependencies": {
+    "@1password/connect": "^1.4.2",
+    "@1password/sdk": "^0.3.1",
+    "chalk": "^4.1.2",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "tsx": "^4.6.0",
+    "typescript": "^5.3.0"
+  },
+  "keywords": [
+    "1password",
+    "password-manager",
+    "vault",
+    "cli",
+    "connect",
+    "sdk"
+  ],
+  "author": {
+    "name": "TeamSpark",
+    "email": "support@teamspark.ai"
+  },
+  "license": "MIT"
+}
+
