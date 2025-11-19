@@ -7,7 +7,7 @@
  * 
  * @example
  * ```ts
- * import { createOnePasswordClient } from '@tsagent/1password';
+ * import { createOnePasswordClient } from '@teamsparkai/1password';
  * 
  * const client = await createOnePasswordClient({
  *   serviceAccountToken: process.env.OP_SERVICE_ACCOUNT_TOKEN

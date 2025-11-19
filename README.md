@@ -9,7 +9,7 @@ This package provides a single, consistent API regardless of which backend you'r
 ## Installation
 
 ```bash
-npm install @tsagent/1password
+npm install @teamsparkai/1password
 ```
 
 ## Library Usage
@@ -17,7 +17,7 @@ npm install @tsagent/1password
 ### Basic Example
 
 ```typescript
-import { createOnePasswordClient } from '@tsagent/1password';
+import { createOnePasswordClient } from '@teamsparkai/1password';
 
 // Create a client (automatically detects Connect vs Cloud based on options)
 const client = await createOnePasswordClient({
@@ -43,7 +43,7 @@ const item = await client.findItem(vault.id, 'My Item');
 ### Parse op:// URIs
 
 ```typescript
-import { parseOpUri } from '@tsagent/1password';
+import { parseOpUri } from '@teamsparkai/1password';
 
 const parsed = parseOpUri('op://vault-name/item-name/password');
 // Returns: { vault: 'vault-name', item: 'item-name', field: 'password' }
@@ -56,7 +56,7 @@ This package includes a CLI tool that demonstrates how to use the library. It's 
 ### Installation
 
 ```bash
-npm install -g @tsagent/1password
+npm install -g @teamsparkai/1password
 ```
 
 ### Usage
@@ -134,7 +134,7 @@ import type {
   ItemFieldInfo,
   ItemSectionInfo,
   ItemUrlInfo
-} from '@tsagent/1password';
+} from '@teamsparkai/1password';
 ```
 
 ## Architecture
