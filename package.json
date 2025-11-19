@@ -1,6 +1,6 @@
 {
   "name": "@teamsparkai/1password",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "1Password client library with CLI demo - unified interface for Connect and Cloud SDK",
   "type": "module",
   "main": "dist/index.js",

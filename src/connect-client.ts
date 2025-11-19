@@ -1,7 +1,7 @@
 import { OnePasswordConnect, Vault } from '@1password/connect';
-import { Item } from '@1password/connect/dist/model/item';
-import { FullItem } from '@1password/connect/dist/model/fullItem';
-import { FullItemAllOfFields } from '@1password/connect/dist/model/fullItemAllOfFields';
+import { Item } from '@1password/connect/dist/model/item.js';
+import { FullItem } from '@1password/connect/dist/model/fullItem.js';
+import { FullItemAllOfFields } from '@1password/connect/dist/model/fullItemAllOfFields.js';
 import { OnePasswordClient, VaultInfo, ItemInfo, ItemDetail, ItemFieldInfo, ItemSectionInfo } from './client.js';
 import { ItemCategory, ItemFieldType } from '@1password/sdk';
 
